@@ -29,9 +29,11 @@ export default function Experience() {
 
           <motion.p className="text-lg font-sans leading-relaxed">
             I'm a frontend developer with a passion for security, clean design,
-            and creating inclusive, accessible web experiences. I’m currently
-            studying full-time and building real-world projects using React,
-            TypeScript, and Tailwind CSS. My goal is to work with teams that
+            and creating inclusive, accessible web experiences. I graduated from a
+            two-year Frontend Development with Security program in June 2026
+            and worked on production e-commerce storefronts during my
+            internship at NoA Ignite. I build with React, Next.js, TypeScript,
+            and Tailwind CSS. My goal is to work with teams that
             value thoughtful interfaces, accessibility, and user trust.
           </motion.p>
 
