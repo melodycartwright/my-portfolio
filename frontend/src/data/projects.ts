@@ -8,7 +8,7 @@ export const projects: Project[] = [
     id: 1,
     title: "Chatify Client",
     description:
-      "Chatify Client is a modern React chat application that features real-time messaging, secure authentication, user profile management, and dynamic conversation handling. Built with best practices in mind, it uses React Context for state management, Axios for API integration, and DOMPurify for security. The project demonstrates advanced frontend skills, including modular architecture, responsive UI, error handling with Sentry, and clean code organization—making it an ideal showcase of professional web development expertise.",
+      "Chatify Client is a modern React chat application that features automatically refreshing conversations, secure authentication, user profile management, and dynamic conversation handling. Built with best practices in mind, it uses React Context for state management, Axios for API integration, and DOMPurify for security. The project demonstrates advanced frontend skills, including modular architecture, responsive UI, error handling with Sentry, and clean code organization—making it an ideal showcase of professional web development expertise.",
     image: chatify,
 
     url: "https://chatifyclient.netlify.app/login",
